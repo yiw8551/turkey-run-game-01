@@ -1,0 +1,33 @@
+/* Gobble Dash page shell: a warm dark backdrop that frames the canvas. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2b1204 radial-gradient(ellipse at 50% 30%, #4a2410 0%, #2b1204 70%);
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.wrap {
+  width: min(1280px, 100vw);
+  padding: 18px 14px 10px;
+  text-align: center;
+}
+
+canvas#game {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 4px #7a4a21;
+  background: #ff9e5e;
+}
+
+.hint {
+  color: #d9b98c;
+  font-size: 15px;
+  margin: 12px 0 4px;
+}
